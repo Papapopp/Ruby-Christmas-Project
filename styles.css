@@ -1,0 +1,145 @@
+:root { color-scheme: dark; font-family: Arial, Helvetica, sans-serif; color: #c6c8cb; background: #1b2838; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; border: 0; color: inherit; }
+a { color: #66c0f4; text-decoration: none; }
+a:hover { color: #fff; }
+button:hover { filter: brightness(1.18); }
+:focus-visible { outline: 2px solid #66c0f4; outline-offset: 4px; }
+[hidden] { display: none !important; }
+svg { width: 22px; height: 22px; fill: currentColor; flex-shrink: 0; }
+.icon-definitions { position: absolute; width: 0; height: 0; overflow: hidden; }
+.game-bar { position: sticky; top: 0; z-index: 2; height: 100px; background: linear-gradient(105deg, #303640, #424a54 55%, #333a43); box-shadow: 0 1px 5px #0005; }
+.game-bar-inner { max-width: 996px; height: 100%; margin: auto; display: flex; gap: 18px; align-items: center; }
+.game-logo { width: 166px; height: 78px; object-fit: cover; display: block; }
+.game-name { font-size: 30px; color: #f1f1f1; font-weight: 300; }
+.game-actions { display: flex; gap: 16px; margin-top: 3px; }
+.small-button { height: 35px; min-width: 101px; padding: 0 18px; font-size: 14px; border-radius: 2px; background: #303741; box-shadow: 0 2px 6px #0003; }
+.small-button.favorite { min-width: 62px; padding: 0 15px; }
+.favorite[aria-pressed="true"] { color: #66c0f4; }
+.favorite[aria-pressed="true"] svg { fill: #66c0f444; }
+.blue { color: #2c9deb; margin-left: 7px; }
+.links-menu { position: relative; }
+.dropdown { position: absolute; right: 0; top: 41px; width: 190px; background: #171d25; padding: 8px; box-shadow: 0 4px 16px #0008; z-index: 3; }
+.dropdown a { display: block; padding: 10px; font-size: 14px; }
+.news-feed { width: min(1110px, calc(100% - 40px)); margin: 0 auto; padding: 22px 0 40px; }
+.community-tabs { display: flex; flex-wrap: wrap; gap: 25px; padding: 12px 18px; background: #101923; }
+.community-tabs .selected { color: #fff; border-bottom: 3px solid #66c0f4; }
+.feed-heading { display: flex; align-items: center; justify-content: space-between; padding: 20px 18px; }
+.feed-heading h1 { font-size: 24px; font-weight: normal; margin: 0; }
+.feed-heading span { background: #101923; padding: 10px 20px; font-size: 14px; }
+.feed-post, .feed-secondary { background: #101923; text-align: left; display: block; width: 100%; padding: 22px; margin-bottom: 20px; }
+.feed-post time { float: right; font-size: 14px; color: #8f98a0; }
+.feed-post h2, .feed-secondary h2 { font-size: 25px; font-weight: normal; color: #66c0f4; }
+.feed-post img { width: 100%; max-height: 330px; object-fit: cover; }
+.feed-post p, .feed-secondary p { line-height: 1.6; }
+.read-more { font-size: 14px; color: #66c0f4; }
+.feed-reactions { display: flex; gap: 20px; margin-top: 18px; }
+.feed-reactions .reaction-total { font-size: 16px; }
+.feed-reactions svg { width: 20px; height: 20px; }
+dialog { padding: 0; border: 1px solid #404752; color: #c6c8cb; background: linear-gradient(120deg, #303640, #26313b 63%, #27292e); width: min(996px, calc(100% - 96px)); max-width: none; max-height: calc(100dvh - 140px); margin: 0 auto; top: 170px; overflow: visible; box-shadow: 0 0 35px #0008; border-radius: 2px; }
+dialog::backdrop { background: rgba(0, 3, 5, .89); top: 100px; }
+dialog article { max-height: calc(100dvh - 190px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #69707a transparent; }
+.modal-tools { position: absolute; right: -25px; top: -48px; display: grid; gap: 8px; z-index: 1; }
+.close-button { display: flex; align-items: center; justify-content: center; background: linear-gradient(#555861, #3f424a); border: 1px solid #737781; border-radius: 50%; width: 60px; height: 60px; font-size: 53px; font-weight: 200; line-height: 44px; color: #b8bbc6; box-shadow: 0 2px 12px #0005; }
+.scroll-button { width: 60px; height: 34px; font-size: 20px; background: linear-gradient(#60616b, #464750); border: 1px solid #767780; border-radius: 4px; color: #c0bfcc; }
+.post-header { background: linear-gradient(100deg, #414650, #343e49 70%, #2c333b); padding: 20px 28px 18px; }
+.post-meta { font-size: 14px; line-height: 21px; }
+.eyebrow { color: #24a4ff; font-weight: bold; font-size: 14px; }
+.posted { color: #93979f; letter-spacing: 1px; margin-left: 5px; font-size: 14px; }
+.posted time { letter-spacing: 0; }
+.post-header h1 { font-size: 28px; color: #e4e5e7; font-weight: 300; margin: 4px 0 0; line-height: 1.25; }
+.post-content { padding: 0 28px; font-size: 17px; line-height: 1.5; }
+.greeting { margin: 28px 0 24px; }
+.announcement-banner { position: relative; aspect-ratio: 2.43; width: 100%; overflow: hidden; background: #092638; }
+.announcement-banner img { width: 100%; height: 100%; object-fit: cover; }
+.announcement-banner span { position: absolute; right: 18%; bottom: 29.4%; width: 23.4%; height: 12.1%; display: flex; align-items: center; justify-content: center; background: linear-gradient(#9ac4ea, #659ac9); color: #fff; font-family: Georgia, serif; font-size: clamp(10px, 1.7vw, 23px); font-weight: bold; text-align: center; line-height: 1; overflow: hidden; }
+.post-body { margin: 48px 0 62px; }
+.post-body p { margin: 0 0 24px; }
+.post-body p:last-child { margin-bottom: 0; }
+.store-card { display: grid; grid-template-columns: 1fr 1fr; background: linear-gradient(#182029, #081218); color: #a6a9ae; box-shadow: 0 0 12px #0006; line-height: 1.25; }
+.store-card:hover { color: #c6c8cb; box-shadow: 0 0 0 1px #66c0f4; }
+.store-card > img { width: 100%; height: 100%; object-fit: cover; }
+.store-details { padding: 16px 15px; display: flex; flex-direction: column; min-width: 0; }
+.store-details p { margin: 0 0 12px; font-size: 16px; }
+.tags { display: flex; flex-wrap: wrap; gap: 3px; margin-bottom: 10px; }
+.tags span { background: #0d1b24; color: #bac9d2; padding: 3px 7px; font-size: 11px; }
+.store-details small { font-size: 12px; }
+.store-link { align-self: flex-end; margin-top: auto; padding-top: 12px; font-size: 16px; }
+.social-section { margin: 70px 0 32px; font-size: 16px; letter-spacing: .7px; color: #adb4bb; }
+.social-links { display: flex; align-items: center; gap: 10px; }
+.social-links a { color: #adb4bb; font-size: 29px; line-height: 1.3; }
+.social-links a:hover { color: #fff; }
+.post-footer { display: flex; gap: 12px; align-items: center; padding: 28px; background: linear-gradient(110deg, #3c4046, #30373f 65%, #272c32); }
+.rating-group, .discussion-group { background: #242a30a6; border-radius: 4px; display: flex; gap: 12px; align-items: center; padding: 16px; }
+.reaction-total { display: flex; gap: 8px; align-items: center; color: #2b9ef4; font-size: 20px; font-weight: bold; }
+.reaction-total svg { width: 27px; height: 27px; }
+.action-button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; height: 40px; padding: 0 16px; border-radius: 2px; background: #414a56; color: #e0e2e5; font-size: 16px; box-shadow: 0 2px 4px #0004; white-space: nowrap; }
+.action-button svg { color: #bfc4cc; }
+.action-button[aria-pressed="true"] { background: #24658f; }
+.downvote { padding: 0 14px; }
+.downvote svg { transform: rotate(180deg); }
+.share-button { margin-left: auto; }
+.share-panel { padding: 24px 28px; background: #18222c; font-size: 15px; line-height: 1.5; border-top: 1px solid #45505c; }
+.share-panel label { display: block; margin-bottom: 10px; }
+.share-panel input { width: 100%; padding: 12px; border: 1px solid #687686; background: #0e1822; color: #eee; }
+.status-toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); z-index: 10; background: #162d40; border: 1px solid #66c0f4; border-radius: 3px; padding: 12px 20px; font-size: 14px; box-shadow: 0 4px 20px #0008; max-width: calc(100% - 32px); pointer-events: none; opacity: 0; transition: opacity .2s; }
+.status-toast.visible { opacity: 1; }
+@media (max-height: 1000px) and (min-width: 701px) {
+  .game-bar { height: 76px; }
+  .game-logo { width: 128px; height: 60px; }
+  .game-name { font-size: 25px; }
+  .small-button { height: 28px; font-size: 12px; min-width: 85px; }
+  dialog { top: 128px; max-height: calc(100dvh - 148px); }
+  dialog article { max-height: calc(100dvh - 148px); }
+  dialog::backdrop { top: 76px; }
+}
+@media (max-width: 1100px) and (min-width: 701px) {
+  .game-bar-inner { width: calc(100% - 96px); }
+  .post-footer { flex-wrap: wrap; padding: 20px; gap: 10px; }
+  .rating-group, .discussion-group { padding: 10px; gap: 8px; }
+}
+@media (max-width: 700px) {
+  .game-bar { height: 84px; }
+  .game-bar-inner { margin: 0 16px; gap: 12px; }
+  .game-logo { width: 100px; height: 47px; }
+  .game-name { font-size: 22px; }
+  .game-actions { gap: 7px; }
+  .small-button { height: 27px; font-size: 12px; min-width: 65px; padding: 0 10px; }
+  .small-button.favorite { min-width: 34px; padding: 0 7px; }
+  .favorite svg { width: 18px; height: 18px; }
+  dialog { width: calc(100% - 24px); top: 116px; max-height: calc(100dvh - 128px); }
+  dialog article { max-height: calc(100dvh - 128px); }
+  dialog::backdrop { top: 84px; }
+  .modal-tools { top: -24px; right: 0; }
+  .close-button { width: 40px; height: 40px; font-size: 36px; line-height: 30px; }
+  .scroll-button { display: none; }
+  .post-header { padding: 18px 18px 16px; }
+  .post-meta { padding-right: 12px; }
+  .eyebrow, .posted { font-size: 10px; }
+  .posted { display: block; margin: 3px 0 0; }
+  .post-header h1 { font-size: 24px; margin-top: 7px; }
+  .post-content { padding: 0 18px; font-size: 15px; }
+  .greeting { margin: 22px 0 18px; }
+  .announcement-banner span { font-size: clamp(7px, 2vw, 13px); }
+  .post-body { margin: 28px 0 34px; }
+  .post-body p { margin-bottom: 20px; }
+  .store-card { grid-template-columns: 1fr; }
+  .store-card > img { aspect-ratio: 460 / 215; }
+  .store-details p { font-size: 14px; }
+  .social-section { margin: 36px 0 24px; font-size: 13px; }
+  .post-footer { flex-wrap: wrap; padding: 16px; gap: 12px; }
+  .rating-group, .discussion-group { padding: 8px; gap: 8px; }
+  .action-button { font-size: 13px; height: 34px; gap: 7px; padding: 0 10px; }
+  .action-button svg { width: 18px; height: 18px; }
+  .reaction-total { font-size: 16px; gap: 5px; }
+  .reaction-total svg { width: 20px; height: 20px; }
+  .share-button { margin-left: 0; }
+  .news-feed { width: calc(100% - 24px); }
+  .community-tabs { gap: 15px; font-size: 13px; }
+  .feed-heading { padding: 20px 0; }
+  .feed-heading h1 { font-size: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
